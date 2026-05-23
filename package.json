@@ -1,0 +1,17 @@
+{
+  "name": "ats-resume-system",
+  "version": "1.0.0",
+  "description": "ATS-Friendly Resume Analyzer & Builder System",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=backend\" \"npm run dev --workspace=frontend\"",
+    "install:all": "npm install && npm install --workspace=frontend && npm install --workspace=backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
